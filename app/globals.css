@@ -2,15 +2,15 @@
 
 @theme {
   --color-gradely-50: #F0F6FF;
-  --color-gradely-100: #E0EDFF;
-  --color-gradely-200: #C7DDFF;
-  --color-gradely-300: #9EBEFF;
-  --color-gradely-400: #528BFF;
+  --color-gradely-100: #DCEAFF;
+  --color-gradely-200: #BAD5FF;
+  --color-gradely-300: #8AB7FF;
+  --color-gradely-400: #4B8CFF;
   --color-gradely-500: #1463FF;
-  --color-gradely-600: #0C53E4;
-  --color-gradely-700: #0A42BA;
-  --color-gradely-800: #0B338D;
-  --color-gradely-900: #08142E;
+  --color-gradely-600: #0B52D9;
+  --color-gradely-700: #0842B5;
+  --color-gradely-800: #073188;
+  --color-gradely-900: #061D52;
 
   --color-accent-400: #FFB800;
   --color-accent-500: #FF9F0A;
@@ -24,4 +24,5 @@ html {
 body {
   margin: 0;
   padding: 0;
+  background: #ffffff;
 }
