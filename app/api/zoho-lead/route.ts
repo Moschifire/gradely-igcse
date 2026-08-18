@@ -67,7 +67,7 @@ export async function POST(req: Request) {
                     {
                         Deal_Name: `${body.nameOrSchool} - Partnership`,
                         Pipeline: 'Partnership',
-                        Stage: 'Qualification',
+                        Stage: 'Prospecting',
                         Lead_Source: 'IGCSE Prep Landing Page - School',
                         Description: `Contact Role: ${body.extraInfo}\nEmail: ${body.email}\nPhone: ${body.phone}\nSubjects Needed: ${body.subjects.join(', ')}\nPreferred Meeting Slot: ${body.preferredDate} (${body.preferredTimeSlot})`,
                     },
